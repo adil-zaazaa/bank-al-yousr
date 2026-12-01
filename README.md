@@ -1,5 +1,30 @@
-  - Identifiant : bankalyousr24@gmail.com
-  - Mot de passe : Geolocalisation24@1
+
+Bonjour à tous,
+
+Je souhaite faire un point sur deux sujets nécessitant une coordination entre les équipes concernées :
+
+**1. Google Business Profile – Vérification d'une agence**
+
+La fiche Google Business Profile d'une de nos agences rencontre actuellement un blocage au niveau de la procédure de vérification.
+
+Je propose d'étudier une alternative permettant de finaliser cette vérification, idéalement par e-mail, en remplacement de la vérification vidéo. Une autre possibilité serait d'envisager la création et la validation d'une fiche correspondant à une autre agence physique, puis de traiter séparément la fiche actuellement bloquée.
+
+L'objectif est de régulariser la situation tout en préservant les fiches des agences déjà validées.
+
+**2. Procédure de mise à jour du site web officiel**
+
+Je souhaite également que nous définissions une procédure claire de gestion et de mise à jour du site officiel de Banque Al Yousr, en coordination avec l'agence digitale et le service SI.
+
+Cette procédure devrait notamment préciser :
+- Le circuit de transmission et de validation des demandes de modification.
+- La répartition des responsabilités entre Marketing, agence digitale et SI.
+- Les modalités de traitement et de suivi des demandes.
+- Les délais de prise en charge et de mise en production.
+- La validation des modifications avant leur mise en ligne.
+
+L'objectif est de fluidifier les échanges, d'améliorer le suivi des interventions et de garantir une gestion efficace du site web.
+
+
 ---------------------------------------------------------
 À partir de la « Synthèse stratégique des audits SEO & UX » présente dans mes sources, enrichis ou rédige la section dédiée aux recommandations techniques prioritaires à transmettre à l'agence web pour le site Drupal de Bank Al Yousr (alyousr.ma).
 Contexte constaté : Les balises <title> et <h1> contiennent déjà le nom exact « Bank Al Yousr », mais plusieurs optimisations techniques d'indexation, d'architecture d'URL et de stabilité visuelle (Core Web Vitals) sont manquantes.
